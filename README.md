@@ -42,5 +42,7 @@ The objective of the project is to practice:
 ## Learning Outcome
 -Building interactive dashboard in excel
 -Designing KPI driven reports
+
+![Dashboard Preview](dashboard_preview.png)
 -Creating business insights from raw sales data
 -Managing slicer interactions across multiple pivot charts
